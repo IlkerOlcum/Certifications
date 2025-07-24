@@ -13,7 +13,7 @@ This certification focused on simulating real-world internal network penetration
 > - Manual exploitation & post-exploitation techniques  
 > - Report writing aligned with NIST SP 800-115 and OWASP standards
 
----
+---![PJPT Certificate](2025-07-25%2001_04_30-Practical%20Junior%20Penetration%20Tester%20•%20Ilker%20Cem%20Olcum%20•%20TCM%20Security.png)
 
 ## 🌐 Practical Web Penetration Tester Associate (PWPA)
 
@@ -39,3 +39,5 @@ It covered both automated and manual approaches to discovering and understanding
 > **Tools used:** Burp Suite, FFUF, SQLMap, Webhook.site, browser dev tools
 
 > These vulnerabilities were tested through real-world exploitation scenarios during the exam using tools like Burp Suite, FFUF, SQLMap, Webhook.site, and browser dev tools.
+
+![PWPA Certificate](2025-07-25%2001_05_11-Practical%20Web%20Pentest%20Associate%20•%20IlkerCem%20Olcum%20•%20TCM%20Security.png)
