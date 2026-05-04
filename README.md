@@ -50,3 +50,33 @@ Hands-on web application security certification focused on identifying and explo
 </p>
 
 <br>
+
+---
+
+## 🛡️ PSAA - Practical SOC Analyst Associate
+
+## Summary
+Hands-on cybersecurity certification focused on security monitoring, log analysis, and incident detection within a Security Operations Center (SOC) environment.
+
+## Skills Gained
+- Log Analysis & Event Correlation
+- Threat Detection & Investigation
+- Security Monitoring & Alert Handling
+- Basic Incident Response
+- Understanding attacker behavior in logs
+
+## Tools Used
+- SIEM Concepts (Splunk / Sentinel basics)
+- Log analysis techniques
+- Detection methodologies
+
+## Verification
+- Issued via Accredible platform
+
+---
+
+<p align="center">
+  <img src="psaa.png" width="350">
+</p>
+
+<br>
