@@ -1,4 +1,4 @@
-# PJPT - Practical Junior Penetration Tester
+## 🔴 PJPT - Practical Junior Penetration Tester
 
 ## Summary
 Hands-on penetration testing certification focused on real-world attack techniques including Active Directory, network enumeration, and privilege escalation.
@@ -16,6 +16,9 @@ Hands-on penetration testing certification focused on real-world attack techniqu
 - BloodHound
 - Burp Suite
 
+## Verification
+- [View Certificate](https://www.credential.net/c2e3809f-cb77-475f-991c-2e3357ead986)
+
 ---
 
 <p align="center">
@@ -26,7 +29,7 @@ Hands-on penetration testing certification focused on real-world attack techniqu
 
 ---
 
-# PWPA - Practical Web Penetration Tester Associate
+## 🔴 PWPA - Practical Web Penetration Tester Associate
 
 ## Summary
 Hands-on web application security certification focused on identifying and exploiting real-world vulnerabilities such as XSS, SQL Injection, and IDOR.
@@ -43,6 +46,9 @@ Hands-on web application security certification focused on identifying and explo
 - SQLMap
 - Browser Developer Tools
 
+## Verification
+- [View Certificate](https://www.credential.net/2395c439-391a-493c-96e2-f5e71c70acf3)
+
 ---
 
 <p align="center">
@@ -53,7 +59,7 @@ Hands-on web application security certification focused on identifying and explo
 
 ---
 
-## 🛡️ PSAA - Practical SOC Analyst Associate
+## 🔵 PSAA - Practical SOC Analyst Associate
 
 ## Summary
 Hands-on cybersecurity certification focused on security monitoring, log analysis, and incident detection within a Security Operations Center (SOC) environment.
@@ -71,7 +77,7 @@ Hands-on cybersecurity certification focused on security monitoring, log analysi
 - Detection methodologies
 
 ## Verification
-- Issued via Accredible platform
+- [View Certificate](https://www.credential.net/b4e5a08a-1174-4f9e-b7b2-07cc5c807437)
 
 ---
 
