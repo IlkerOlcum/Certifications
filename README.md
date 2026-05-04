@@ -18,7 +18,11 @@ Hands-on penetration testing certification focused on real-world attack techniqu
 
 ---
 
-<img src="2025-07-25 01_04_30-Practical Junior Penetration Tester • Ilker Cem Olcum • TCM Security.png" width="500">
+<p align="center">
+  <img src="pjpt.png" width="450">
+</p>
+
+<br>
 
 ---
 
@@ -41,4 +45,8 @@ Hands-on web application security certification focused on identifying and explo
 
 ---
 
-<img src="2025-07-25 01_05_11-Practical Web Pentest Associate • IlkerCem Olcum • TCM Security.png" width="500">
+<p align="center">
+  <img src="pwpa.png" width="450">
+</p>
+
+<br>
