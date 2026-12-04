@@ -24,7 +24,9 @@ Industry-recognized Cisco certification covering network infrastructure, routing
 
 ## Certificate
 
-![CCNA Certificate](ccna.png)
+<p align="center">
+  <img src="ccna.png" width="500" alt="CCNA Certificate">
+</p>
 
 ---
 
