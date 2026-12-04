@@ -1,3 +1,37 @@
+# 🔵 CCNA - Cisco Certified Network Associate
+
+## Summary
+
+Industry-recognized Cisco certification covering network infrastructure, routing and switching, network security, IP services, wireless networking, and automation.
+
+## Key Skills
+
+- IPv4 & IPv6 Addressing and Subnetting
+- VLANs, Trunking, STP & EtherChannel
+- Static Routing & OSPF
+- ACLs, NAT & DHCP
+- Network Security Fundamentals
+- Wireless Networking & WLC
+- Network Automation & Programmability
+- Network Troubleshooting
+
+## Certification Details
+
+- **Issuer:** Cisco
+- **Exam:** 200-301 CCNA
+- **Issued:** December 4, 2026
+- **Valid Until:** December 4, 2029
+
+## Certificate
+
+![CCNA Certificate](ccna.png)
+
+---
+
+
+
+
+
 ## 🔴 PJPT - Practical Junior Penetration Tester
 
 ## Summary
