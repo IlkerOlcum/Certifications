@@ -1,3 +1,5 @@
+![Certifications — project cover](assets/cover.jpg)
+
 # 🔵 CCNA - Cisco Certified Network Associate
 
 ## Summary
